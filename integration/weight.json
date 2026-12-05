@@ -1,0 +1,43 @@
+{
+  "target": "app/index.html",
+  "js": {
+    "app.js": {
+      "raw": 27045,
+      "gzip": 7246
+    },
+    "sw.js": {
+      "raw": 1565,
+      "gzip": 611
+    }
+  },
+  "paint": {
+    "index.html": {
+      "raw": 8804,
+      "gzip": 2673
+    },
+    "styles.css": {
+      "raw": 8084,
+      "gzip": 2205
+    },
+    "app.js": {
+      "raw": 27045,
+      "gzip": 7246
+    }
+  },
+  "jsTotal": {
+    "raw": 28610,
+    "gzip": 7857
+  },
+  "paintTotal": {
+    "raw": 43933,
+    "gzip": 12124
+  },
+  "limits": {
+    "jsGzipKB": 120,
+    "paintGzipKB": 400
+  },
+  "pass": {
+    "jsUnderLimit": true,
+    "paintUnderLimit": true
+  }
+}

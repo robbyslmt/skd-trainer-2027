@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Latihan CAT SKD</title>
+  <meta name="description" content="Simulator Tes Berbasis Komputer untuk Seleksi Kompetensi Dasar: TWK, TIU, dan TKP.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="loncat-konten" href="#konten">Langsung ke konten utama</a>
+
+  <header class="kepala">
+    <div class="kepala-dalam">
+      <p class="merk">Latihan CAT SKD</p>
+      <p class="sub-merk">Simulator Seleksi Kompetensi Dasar: TWK, TIU, dan TKP</p>
+    </div>
+  </header>
+
+  <main id="konten">
+
+    <!-- LAYAR MULAI -->
+    <section id="layar-mulai" class="layar" aria-labelledby="judul-mulai">
+      <div class="kartu">
+        <h1 id="judul-mulai">Selamat Datang di Simulator CAT SKD</h1>
+        <p>Latihan ini meniru tata cara tes berbasis komputer yang sesungguhnya: soal tampil per bagian, waktu berjalan otomatis per bagian, dan jawaban kosong dihitung nol.</p>
+
+        <h2>Struktur Ujian</h2>
+        <table class="tabel-info">
+          <caption class="sembunyi-visual">Struktur ujian SKD</caption>
+          <thead>
+            <tr>
+              <th scope="col">Bagian</th>
+              <th scope="col">Jumlah Soal</th>
+              <th scope="col">Waktu</th>
+              <th scope="col">Batas Lulus</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">TWK (Tes Wawasan Kebangsaan)</th>
+              <td>30 soal</td>
+              <td>20:00</td>
+              <td>Nilai 65</td>
+            </tr>
+            <tr>
+              <th scope="row">TIU (Tes Intelegensia Umum)</th>
+              <td>35 soal</td>
+              <td>25:00</td>
+              <td>Nilai 80</td>
+            </tr>
+            <tr>
+              <th scope="row">TKP (Tes Karakteristik Pribadi)</th>
+              <td>80 soal</td>
+              <td>55:00</td>
+              <td>Nilai 166</td>
+            </tr>
+          </tbody>
+        </table>
+        <p>Nilai kumulatif adalah jumlah ketiga bagian, dengan batas lulus 311 dari skor maksimum 400. Setiap bagian dinilai sendiri-sendiri, jadi satu bagian yang lemah tidak tertutup oleh bagian yang kuat.</p>
+
+        <h2>Pilih Mode Waktu</h2>
+        <fieldset class="pilih-mode">
+          <legend>Mode waktu ujian</legend>
+          <div class="opsi-mode">
+            <label class="kartu-mode">
+              <input type="radio" name="mode-waktu" value="reguler" checked>
+              <span class="judul-mode">Mode Reguler: 100 Menit</span>
+              <span class="desk-mode">Waktu standar: TWK 20 menit, TIU 25 menit, TKP 55 menit.</span>
+            </label>
+            <label class="kartu-mode">
+              <input type="radio" name="mode-waktu" value="adaptasi">
+              <span class="judul-mode">Mode Adaptasi: 130 Menit</span>
+              <span class="desk-mode">Akomodasi bagi peserta netra. Waktu tiap bagian diperpanjang secara proporsional: TWK 26 menit, TIU 32 menit 30 detik, TKP 71 menit 30 detik.</span>
+            </label>
+          </div>
+        </fieldset>
+
+        <h2>Cara Menggunakan</h2>
+        <ul>
+          <li>Jawaban dipilih dengan klik atau tombol angka 1 sampai 5.</li>
+          <li>Pindah soal dengan tombol panah kiri dan kanan pada papan ketik.</li>
+          <li>Tandai soal yang perlu ditinjau dengan tombol Tandai Ragu atau tombol F.</li>
+          <li>Grid soal menunjukkan status setiap nomor: terjawab, kosong, atau ditandai ragu.</li>
+          <li>Waktu tiap bagian berjalan otomatis. Jika waktu bagian habis, sistem berpindah ke bagian berikutnya. Saat waktu terakhir habis, jawaban dikirim otomatis.</li>
+        </ul>
+
+        <button id="tombol-mulai" class="tombol tombol-utama" type="button">Mulai Ujian</button>
+        <button id="tombol-lanjutkan" class="tombol tombol-kedua" type="button" hidden>Lanjutkan Ujian yang Tersimpan</button>
+      </div>
+    </section>
+
+    <!-- LAYAR UJIAN -->
+    <section id="layar-ujian" class="layar" aria-labelledby="nama-bagian" hidden>
+      <div class="bilah-atas">
+        <div class="blok-bagian">
+          <p class="label-kecil">Bagian <span id="nomor-bagian">1</span> dari 3</p>
+          <h2 id="nama-bagian">Tes Wawasan Kebangsaan</h2>
+        </div>
+        <div class="blok-waktu">
+          <p class="label-kecil">Sisa Waktu Bagian</p>
+          <p id="sisa-waktu" class="angka-waktu" role="timer" aria-hidden="true">20:00</p>
+          <p id="sisa-waktu-pembantu" class="sembunyi-visual" aria-live="polite"></p>
+          <p id="indikator-laju" class="laju laju-aman" role="status">Laju sesuai</p>
+        </div>
+      </div>
+
+      <div class="ruang-ujian">
+        <article class="kartu kartu-soal" aria-labelledby="teks-soal">
+          <p class="label-kecil" id="posisi-soal">Soal 1 dari 30</p>
+          <h3 id="teks-soal" class="teks-soal"></h3>
+          <div id="daftar-pilihan" class="daftar-pilihan" role="radiogroup" aria-labelledby="teks-soal"></div>
+          <div class="aksi-soal">
+            <button id="tombol-sebelumnya" class="tombol" type="button">Soal Sebelumnya</button>
+            <button id="tombol-ragu" class="tombol" type="button" aria-pressed="false">Tandai Ragu (F)</button>
+            <button id="tombol-berikutnya" class="tombol" type="button">Soal Berikutnya</button>
+          </div>
+        </article>
+
+        <aside class="kartu panel-grid" aria-labelledby="judul-grid">
+          <h3 id="judul-grid" class="label-kecil">Grid Soal</h3>
+          <div class="tab-bagian" role="tablist" aria-label="Pilih bagian ujian">
+            <button class="tab-aktif" type="button" role="tab" aria-selected="true" data-bagian="0">TWK</button>
+            <button type="button" role="tab" aria-selected="false" data-bagian="1">TIU</button>
+            <button type="button" role="tab" aria-selected="false" data-bagian="2">TKP</button>
+          </div>
+          <div id="grid-soal" class="grid-soal" role="group" aria-label="Navigasi nomor soal"></div>
+          <div class="keterangan-grid">
+            <span><span class="kotak contoh-terjawab" aria-hidden="true"></span> Terjawab</span>
+            <span><span class="kotak contoh-kosong" aria-hidden="true"></span> Kosong</span>
+            <span><span class="kotak contoh-ragu" aria-hidden="true"></span> Ragu</span>
+          </div>
+          <p class="petunjuk-pintasan">Pintasan papan ketik: angka 1 sampai 5 pilih jawaban, panah kiri kanan pindah soal, F tandai ragu.</p>
+          <button id="tombol-kirim" class="tombol tombol-utama tombol-lebar" type="button">Kirim Jawaban</button>
+        </aside>
+      </div>
+
+      <dialog id="dialog-kirim" aria-labelledby="judul-dialog">
+        <h3 id="judul-dialog">Kirim semua jawaban?</h3>
+        <p id="ringkasan-dialog"></p>
+        <div class="baris-dialog">
+          <button id="tombol-batal-kirim" class="tombol" type="button">Batal</button>
+          <button id="tombol-kirim-yakin" class="tombol tombol-utama" type="button">Ya, Kirim</button>
+        </div>
+      </dialog>
+    </section>
+
+    <!-- LAYAR HASIL -->
+    <section id="layar-hasil" class="layar" aria-labelledby="judul-hasil" hidden>
+      <div class="kartu">
+        <h1 id="judul-hasil">Hasil Ujian</h1>
+        <p id="ringkasan-hasil" class="ringkasan-hasil"></p>
+
+        <h2>Nilai Per Bagian</h2>
+        <div class="tabel-bungkus">
+          <table class="tabel-info" id="tabel-nilai">
+            <caption class="sembunyi-visual">Nilai per bagian dan status kelulusan</caption>
+            <thead>
+              <tr>
+                <th scope="col">Bagian</th>
+                <th scope="col">Benar</th>
+                <th scope="col">Nilai</th>
+                <th scope="col">Batas Lulus</th>
+                <th scope="col">Status</th>
+              </tr>
+            </thead>
+            <tbody></tbody>
+          </table>
+        </div>
+
+        <h2>Evaluasi Empat Gerbang Kelulusan</h2>
+        <ul id="daftar-gerbang" class="daftar-gerbang"></ul>
+
+        <h2>Soal Yang Paling Banyak Menghabiskan Waktu</h2>
+        <p>Sepuluh soal dengan waktu pengerjaan terlama. Gunakan daftar ini untuk melatih laju pengerjaan pada jenis soal yang sama.</p>
+        <ol id="daftar-waktu" class="daftar-waktu"></ol>
+
+        <button id="tombol-ulangi" class="tombol tombol-utama" type="button">Mulai Ujian Baru</button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="kaki">
+    <p>Simulator latihan, bukan ujian resmi. Progres tersimpan di peramban Anda.</p>
+  </footer>
+
+  <script src="app.js"></script>
+  <script>
+    if ("serviceWorker" in navigator) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register("sw.js").catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

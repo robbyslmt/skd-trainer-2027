@@ -1,0 +1,11 @@
+{
+  "target": "app/index.html",
+  "performance": 100,
+  "accessibility": 100,
+  "best-practices": 96,
+  "seo": 100,
+  "lcp": 1052,
+  "cls": 0,
+  "fcp": 1052,
+  "tbt": 0
+}

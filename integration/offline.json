@@ -1,0 +1,53 @@
+{
+  "target": "app/index.html",
+  "cacheName": "skd-trainer-app-v1",
+  "cachedUrls": [
+    "http://localhost:8123/app/index.html",
+    "http://localhost:8123/app/styles.css",
+    "http://localhost:8123/app/app.js",
+    "http://localhost:8123/app/sw.js",
+    "http://localhost:8123/data/tiu-logic.json",
+    "http://localhost:8123/data/twk.json",
+    "http://localhost:8123/data/tiu-visual.json",
+    "http://localhost:8123/data/mocks.json",
+    "http://localhost:8123/data/tkp.json"
+  ],
+  "missingCache": [],
+  "firstLoadOnline": true,
+  "offlineReload": {
+    "readyState": "complete",
+    "title": "Latihan CAT SKD",
+    "hookReady": true,
+    "startVisible": true,
+    "pass": true
+  },
+  "mockCompletion": {
+    "mockId": "mock-01",
+    "requestedItems": 110,
+    "resolvedFromCache": [
+      600,
+      700,
+      900
+    ],
+    "bankFetchOffline": true,
+    "mockItemsResolved": 110,
+    "itemCountsUsed": [
+      30,
+      35,
+      45
+    ],
+    "mockAdapterUsed": true,
+    "examVisible": true,
+    "questionsRendered": true,
+    "submitted": true,
+    "resultVisible": true,
+    "resultText": "Waktu habis. Jawaban dikirim otomatis. Berikut rincian kelulusan Anda per gerbang.",
+    "rows": 4,
+    "gates": 4,
+    "cumulativeLabel": "Kumulatif",
+    "allIndonesian": true,
+    "englishLeak": false,
+    "pass": true
+  },
+  "pass": true
+}

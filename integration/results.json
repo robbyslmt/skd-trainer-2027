@@ -1,0 +1,311 @@
+{
+  "r1": {
+    "perSubMaterial": [
+      {
+        "sub_material": "analogi gambar",
+        "section": "TIU",
+        "correct": 2,
+        "attempted": 2,
+        "readiness": 100
+      },
+      {
+        "sub_material": "berhitung",
+        "section": "TIU",
+        "correct": 2,
+        "attempted": 2,
+        "readiness": 100
+      },
+      {
+        "sub_material": "deret angka",
+        "section": "TIU",
+        "correct": 2,
+        "attempted": 2,
+        "readiness": 100
+      },
+      {
+        "sub_material": "penalaran analitis",
+        "section": "TIU",
+        "correct": 2,
+        "attempted": 2,
+        "readiness": 100
+      },
+      {
+        "sub_material": "penalaran induktif",
+        "section": "TIU",
+        "correct": 2,
+        "attempted": 2,
+        "readiness": 100
+      },
+      {
+        "sub_material": "penalaran matriks",
+        "section": "TIU",
+        "correct": 2,
+        "attempted": 2,
+        "readiness": 100
+      },
+      {
+        "sub_material": "perbandingan kuantitatif",
+        "section": "TIU",
+        "correct": 2,
+        "attempted": 2,
+        "readiness": 100
+      },
+      {
+        "sub_material": "serial gambar",
+        "section": "TIU",
+        "correct": 2,
+        "attempted": 2,
+        "readiness": 100
+      },
+      {
+        "sub_material": "silogisme",
+        "section": "TIU",
+        "correct": 2,
+        "attempted": 2,
+        "readiness": 100
+      },
+      {
+        "sub_material": "soal cerita",
+        "section": "TIU",
+        "correct": 2,
+        "attempted": 2,
+        "readiness": 100
+      },
+      {
+        "sub_material": "Adaptasi TIK",
+        "section": "TKP",
+        "correct": 2,
+        "attempted": 2,
+        "readiness": 100
+      },
+      {
+        "sub_material": "Jejaring Kerja",
+        "section": "TKP",
+        "correct": 2,
+        "attempted": 2,
+        "readiness": 100
+      },
+      {
+        "sub_material": "Pelayanan Publik",
+        "section": "TKP",
+        "correct": 2,
+        "attempted": 2,
+        "readiness": 100
+      },
+      {
+        "sub_material": "Profesionalisme",
+        "section": "TKP",
+        "correct": 2,
+        "attempted": 2,
+        "readiness": 100
+      },
+      {
+        "sub_material": "Sosial Budaya",
+        "section": "TKP",
+        "correct": 2,
+        "attempted": 2,
+        "readiness": 100
+      },
+      {
+        "sub_material": "Bahasa Indonesia",
+        "section": "TWK",
+        "correct": 2,
+        "attempted": 2,
+        "readiness": 100
+      },
+      {
+        "sub_material": "Bela Negara",
+        "section": "TWK",
+        "correct": 2,
+        "attempted": 2,
+        "readiness": 100
+      },
+      {
+        "sub_material": "Empat Konsensus Kebangsaan",
+        "section": "TWK",
+        "correct": 2,
+        "attempted": 2,
+        "readiness": 100
+      },
+      {
+        "sub_material": "Integritas",
+        "section": "TWK",
+        "correct": 2,
+        "attempted": 2,
+        "readiness": 100
+      },
+      {
+        "sub_material": "Nasionalisme",
+        "section": "TWK",
+        "correct": 2,
+        "attempted": 2,
+        "readiness": 100
+      }
+    ],
+    "predicted": {
+      "TWK": 60,
+      "TIU": 70,
+      "TKP": 180,
+      "total": 310
+    },
+    "pointsTo311": 1,
+    "studyPlan": [
+      {
+        "rank": 1,
+        "sub_material": "Adaptasi TIK",
+        "section": "TKP",
+        "readiness": 100,
+        "recommendedItems": 3
+      },
+      {
+        "rank": 2,
+        "sub_material": "Jejaring Kerja",
+        "section": "TKP",
+        "readiness": 100,
+        "recommendedItems": 3
+      },
+      {
+        "rank": 3,
+        "sub_material": "Pelayanan Publik",
+        "section": "TKP",
+        "readiness": 100,
+        "recommendedItems": 3
+      },
+      {
+        "rank": 4,
+        "sub_material": "Profesionalisme",
+        "section": "TKP",
+        "readiness": 100,
+        "recommendedItems": 3
+      },
+      {
+        "rank": 5,
+        "sub_material": "Sosial Budaya",
+        "section": "TKP",
+        "readiness": 100,
+        "recommendedItems": 3
+      },
+      {
+        "rank": 6,
+        "sub_material": "analogi gambar",
+        "section": "TIU",
+        "readiness": 100,
+        "recommendedItems": 3
+      },
+      {
+        "rank": 7,
+        "sub_material": "berhitung",
+        "section": "TIU",
+        "readiness": 100,
+        "recommendedItems": 3
+      },
+      {
+        "rank": 8,
+        "sub_material": "deret angka",
+        "section": "TIU",
+        "readiness": 100,
+        "recommendedItems": 3
+      },
+      {
+        "rank": 9,
+        "sub_material": "penalaran analitis",
+        "section": "TIU",
+        "readiness": 100,
+        "recommendedItems": 3
+      },
+      {
+        "rank": 10,
+        "sub_material": "penalaran induktif",
+        "section": "TIU",
+        "readiness": 100,
+        "recommendedItems": 3
+      },
+      {
+        "rank": 11,
+        "sub_material": "penalaran matriks",
+        "section": "TIU",
+        "readiness": 100,
+        "recommendedItems": 3
+      },
+      {
+        "rank": 12,
+        "sub_material": "perbandingan kuantitatif",
+        "section": "TIU",
+        "readiness": 100,
+        "recommendedItems": 3
+      },
+      {
+        "rank": 13,
+        "sub_material": "serial gambar",
+        "section": "TIU",
+        "readiness": 100,
+        "recommendedItems": 3
+      },
+      {
+        "rank": 14,
+        "sub_material": "silogisme",
+        "section": "TIU",
+        "readiness": 100,
+        "recommendedItems": 3
+      },
+      {
+        "rank": 15,
+        "sub_material": "soal cerita",
+        "section": "TIU",
+        "readiness": 100,
+        "recommendedItems": 3
+      },
+      {
+        "rank": 16,
+        "sub_material": "Bahasa Indonesia",
+        "section": "TWK",
+        "readiness": 100,
+        "recommendedItems": 3
+      },
+      {
+        "rank": 17,
+        "sub_material": "Bela Negara",
+        "section": "TWK",
+        "readiness": 100,
+        "recommendedItems": 3
+      },
+      {
+        "rank": 18,
+        "sub_material": "Empat Konsensus Kebangsaan",
+        "section": "TWK",
+        "readiness": 100,
+        "recommendedItems": 3
+      },
+      {
+        "rank": 19,
+        "sub_material": "Integritas",
+        "section": "TWK",
+        "readiness": 100,
+        "recommendedItems": 3
+      },
+      {
+        "rank": 20,
+        "sub_material": "Nasionalisme",
+        "section": "TWK",
+        "readiness": 100,
+        "recommendedItems": 3
+      }
+    ]
+  },
+  "r3": {
+    "predicted": {
+      "TWK": 30,
+      "TIU": 36,
+      "TKP": 92,
+      "total": 158
+    },
+    "pointsTo311": 153,
+    "firstPlanEntry": {
+      "rank": 1,
+      "sub_material": "Adaptasi TIK",
+      "section": "TKP",
+      "readiness": 50,
+      "recommendedItems": 8
+    }
+  }
+}

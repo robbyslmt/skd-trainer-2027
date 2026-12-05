@@ -1,0 +1,16 @@
+{
+  "target": "app/index.html",
+  "profile": {
+    "name": "Slow 4G (Lighthouse devtools preset)",
+    "downloadMbps": 1.6,
+    "uploadMbps": 0.75,
+    "latencyMs": 150,
+    "cpuSlowdown": 4
+  },
+  "lcpMs": 720,
+  "cls": 0,
+  "pass": {
+    "lcpUnder2500": true,
+    "clsUnder0_1": true
+  }
+}
